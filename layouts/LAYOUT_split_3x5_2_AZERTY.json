@@ -1,0 +1,51 @@
+{
+    "width": 540,
+    "height": 225,
+    "buttons": [
+        { "keycode": 24, "x": 0,   "y": 42,  "width": 43, "height": 43, "text": "a" },
+        { "keycode": 25, "x": 45,  "y": 14,  "width": 43, "height": 43, "text": "z" },
+        { "keycode": 26, "x": 90,  "y": 0,  "width": 43, "height": 43, "text": "e" },
+        { "keycode": 27, "x": 135, "y": 13,  "width": 43, "height": 43, "text": "r" },
+        { "keycode": 28, "x": 180, "y": 19,  "width": 43, "height": 43, "text": "t" },
+        { "keycode": 29, "x": 315, "y": 19,  "width": 43, "height": 43, "text": "y" },
+        { "keycode": 30, "x": 360, "y": 13,  "width": 43, "height": 43, "text": "u" },
+        { "keycode": 31, "x": 405, "y": 0,  "width": 43, "height": 43, "text": "i" },
+        { "keycode": 32, "x": 450, "y": 14,  "width": 43, "height": 43, "text": "o" },
+        { "keycode": 33, "x": 495, "y": 42,  "width": 43, "height": 43, "text": "p" },
+
+
+        { "keycode": 38, "x": 0,   "y": 87,  "width": 43, "height": 43, "text": "q" },
+        { "keycode": 39, "x": 45,  "y": 59,  "width": 43, "height": 43, "text": "s" },
+        { "keycode": 40, "x": 90,  "y": 45,  "width": 43, "height": 43, "text": "d" },
+        { "keycode": 41, "x": 135, "y": 58,  "width": 43, "height": 43, "text": "f" },
+        { "keycode": 42, "x": 180, "y": 64,  "width": 43, "height": 43, "text": "g" },
+        { "keycode": 43, "x": 315, "y": 64,  "width": 43, "height": 43, "text": "h" },
+        { "keycode": 44, "x": 360, "y": 58,  "width": 43, "height": 43, "text": "j" },
+        { "keycode": 45, "x": 405, "y": 45,  "width": 43, "height": 43, "text": "k" },
+        { "keycode": 46, "x": 450, "y": 59,  "width": 43, "height": 43, "text": "l" },
+        { "keycode": 47, "x": 495, "y": 87,  "width": 43, "height": 43, "text": "m" },
+
+
+        { "keycode": 50, "x": 0,   "y": 132, "width": 43, "height": 43, "text": "⬆️" },
+        { "keycode": 52, "x": 2,   "y": 134, "width": 39, "height": 39, "text": "w" },
+        
+        { "keycode": 53, "x": 45,  "y": 104, "width": 43, "height": 43, "text": "x" },
+        { "keycode": 54, "x": 90,  "y": 90, "width": 43, "height": 43, "text": "c" },
+        { "keycode": 55, "x": 135, "y": 103, "width": 43, "height": 43, "text": "v" },
+        { "keycode": 56, "x": 180, "y": 109, "width": 43, "height": 43, "text": "b" },
+        { "keycode": 57, "x": 315, "y": 109, "width": 43, "height": 43, "text": "n" },
+        { "keycode": 58, "x": 360, "y": 103, "width": 43, "height": 43, "text": "," },
+        { "keycode": 59, "x": 405, "y": 90, "width": 43, "height": 43, "text": ";" },
+        { "keycode": 60, "x": 450, "y": 104, "width": 43, "height": 43, "text": ":" },
+
+        { "keycode": 62, "x": 495,   "y": 132, "width": 43, "height": 43, "text": "⬆️" },
+        { "keycode": 61, "x": 497, "y": 134, "width": 39, "height": 39, "text": "!" },
+
+
+        { "keycode": 37,  "x": 158, "y": 169, "width": 43,  "height": 43, "text": "Ctrl" },
+        { "keycode": 23,  "x": 203, "y": 180, "width": 43,  "height": 43, "text": "Tab" },
+        { "keycode": 22, "x": 293, "y": 180, "width": 43,  "height": 43, "text": "BkSp" },
+        { "keycode": 65,  "x": 338, "y": 169, "width": 43,  "height": 43, "text": "Sp" }
+    ]
+}
+

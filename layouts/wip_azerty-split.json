@@ -1,0 +1,69 @@
+{
+    "width": 900,
+    "height": 280,
+    "buttons": [
+        { "keycode": 10,  "x": 0,   "y": 0,   "width": 43, "height": 43, "text": "&" },
+        { "keycode": 11,  "x": 48,  "y": 0,   "width": 43, "height": 43, "text": "é" },
+        { "keycode": 12,  "x": 96,  "y": 0,   "width": 43, "height": 43, "text": "\"" },
+        { "keycode": 13,  "x": 144, "y": 0,   "width": 43, "height": 43, "text": "'" },
+        { "keycode": 14,  "x": 192, "y": 0,   "width": 43, "height": 43, "text": "(" },
+        { "keycode": 15,  "x": 240, "y": 0,   "width": 43, "height": 43, "text": "-" },
+        { "keycode": 16,  "x": 288, "y": 0,   "width": 43, "height": 43, "text": "è" },
+
+        { "keycode": 24,  "x": 0,   "y": 48,  "width": 43, "height": 43, "text": "a" },
+        { "keycode": 25,  "x": 48,  "y": 48,  "width": 43, "height": 43, "text": "z" },
+        { "keycode": 26,  "x": 96,  "y": 48,  "width": 43, "height": 43, "text": "e" },
+        { "keycode": 27,  "x": 144, "y": 48,  "width": 43, "height": 43, "text": "r" },
+        { "keycode": 28,  "x": 192, "y": 48,  "width": 43, "height": 43, "text": "t" },
+        { "keycode": 29,  "x": 240, "y": 48,  "width": 43, "height": 43, "text": "y" },
+        { "keycode": 30,  "x": 288, "y": 48,  "width": 43, "height": 43, "text": "u" },
+
+        { "keycode": 38,  "x": 0,   "y": 96,  "width": 43, "height": 43, "text": "q" },
+        { "keycode": 39,  "x": 48,  "y": 96,  "width": 43, "height": 43, "text": "s" },
+        { "keycode": 40,  "x": 96,  "y": 96,  "width": 43, "height": 43, "text": "d" },
+        { "keycode": 41,  "x": 144, "y": 96,  "width": 43, "height": 43, "text": "f" },
+        { "keycode": 42,  "x": 192, "y": 96,  "width": 43, "height": 43, "text": "g" },
+        { "keycode": 43,  "x": 240, "y": 96,  "width": 43, "height": 43, "text": "h" },
+        { "keycode": 44,  "x": 288, "y": 96,  "width": 43, "height": 43, "text": "j" },
+
+        { "keycode": 52,  "x": 0,   "y": 144, "width": 43, "height": 43, "text": "w" },
+        { "keycode": 53,  "x": 48,  "y": 144, "width": 43, "height": 43, "text": "x" },
+        { "keycode": 54,  "x": 96,  "y": 144, "width": 43, "height": 43, "text": "c" },
+        { "keycode": 37,  "x": 144, "y": 144, "width": 43, "height": 43, "text": "Ctrl" },
+        { "keycode": 133, "x": 192, "y": 144, "width": 43, "height": 43, "text": "Meta" },
+        { "keycode": 64,  "x": 240, "y": 144, "width": 43, "height": 43, "text": "Alt" },
+        { "keycode": 23,  "x": 288, "y": 144, "width": 43, "height": 43, "text": "Tab" },
+
+        { "keycode": 17,  "x": 391, "y": 0,   "width": 43, "height": 43, "text": "_" },
+        { "keycode": 18,  "x": 439, "y": 0,   "width": 43, "height": 43, "text": "ç" },
+        { "keycode": 19,  "x": 487, "y": 0,   "width": 43, "height": 43, "text": "à" },
+        { "keycode": 20,  "x": 535, "y": 0,   "width": 43, "height": 43, "text": "=" },
+        { "keycode": 22,  "x": 583, "y": 0,   "width": 60, "height": 43, "text": "Backspace" },
+        { "keycode": 119, "x": 648, "y": 0,   "width": 43, "height": 43, "text": "Del" },
+
+        { "keycode": 31,  "x": 391, "y": 48,  "width": 43, "height": 43, "text": "i" },
+        { "keycode": 32,  "x": 439, "y": 48,  "width": 43, "height": 43, "text": "o" },
+        { "keycode": 33,  "x": 487, "y": 48,  "width": 43, "height": 43, "text": "p" },
+        { "keycode": 34,  "x": 535, "y": 48,  "width": 43, "height": 43, "text": "^" },
+        { "keycode": 35,  "x": 583, "y": 48,  "width": 43, "height": 43, "text": "$" },
+        { "keycode": 36,  "x": 648, "y": 48,  "width": 60, "height": 43, "text": "Enter" },
+
+        { "keycode": 45,  "x": 391, "y": 96,  "width": 43, "height": 43, "text": "k" },
+        { "keycode": 46,  "x": 439, "y": 96,  "width": 43, "height": 43, "text": "l" },
+        { "keycode": 47,  "x": 487, "y": 96,  "width": 43, "height": 43, "text": "m" },
+        { "keycode": 48,  "x": 535, "y": 96,  "width": 43, "height": 43, "text": "ù" },
+        { "keycode": 49,  "x": 583, "y": 96,  "width": 43, "height": 43, "text": "*" },
+
+        { "keycode": 55,  "x": 391, "y": 144, "width": 43, "height": 43, "text": "v" },
+        { "keycode": 56,  "x": 439, "y": 144, "width": 43, "height": 43, "text": "b" },
+        { "keycode": 57,  "x": 487, "y": 144, "width": 43, "height": 43, "text": "n" },
+        { "keycode": 58,  "x": 535, "y": 144, "width": 43, "height": 43, "text": "," },
+        { "keycode": 59,  "x": 583, "y": 144, "width": 43, "height": 43, "text": ";" },
+        { "keycode": 60,  "x": 631, "y": 144, "width": 43, "height": 43, "text": ":" },
+        { "keycode": 61,  "x": 679, "y": 144, "width": 43, "height": 43, "text": "!" },
+
+        { "keycode": 50,  "x": 0,   "y": 192, "width": 65,  "height": 43, "text": "Shift" },
+        { "keycode": 65,  "x": 192, "y": 192, "width": 140, "height": 43, "text": "Space" },
+        { "keycode": 62,  "x": 648, "y": 192, "width": 65,  "height": 43, "text": "Shift" }
+    ]
+}
